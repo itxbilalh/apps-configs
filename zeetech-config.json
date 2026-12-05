@@ -3,7 +3,7 @@
   "app_open_enabled": true,
   "banner_enabled": true,
   "rewarded_enabled": true,
-  "interstitial_interval": 4,
+  "interstitial_interval": 1,
     "whatsapp": {
         "enabled": false,
        "url": "https://wa.me/+923280475824?text=I Need Help With Sim Details",
