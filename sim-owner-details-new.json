@@ -3,7 +3,7 @@
   "banner_ads_enabled": true,
   "interstitial_enabled": true,
   "app_open_enabled": true,
-  "interstitial_ad_interval": 5,
+  "interstitial_ad_interval": 1,
   "whatsapp": {
     "enabled": false,
     "url": "https://wa.me/+15558397259?text=hii"
